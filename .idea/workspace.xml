@@ -1,4 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="ChangeListManager">
+    <list default="true" id="63f68c23-c0e6-4aa9-a8cc-f6442bd98567" name="Changes" comment="feat: Implementa o padrão Strategy para frete e pagamento">
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/facade/OrderFacade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/strategy/BoletoPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/strategy/CorreiosFreight.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/strategy/CreditCardPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/strategy/DHLFreight.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/strategy/FreightCalculationStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/br/com/dio/strategy/PaymentStrategy.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="SOFT" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "damacosta"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/damacosta/lab-design-patterns-java-dio.git",
+    "accountId": "5f54a254-90bf-4edd-958b-a024b78a1233"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="31CipJgt5J1amB8Jpj99PmXatB5" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="63f68c23-c0e6-4aa9-a8cc-f6442bd98567" name="Changes" comment="" />
+      <created>1755034637481</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755034637481</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Adiciona arquivos de configuração do IntelliJ e .gitignore">
+      <option name="closed" value="true" />
+      <created>1755034859181</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755034859181</updated>
+    </task>
+    <task id="LOCAL-00002" summary="feat: Adiciona o padrão Singleton com a classe StoreSettings">
+      <option name="closed" value="true" />
+      <created>1755034874873</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1755034874873</updated>
+    </task>
+    <task id="LOCAL-00003" summary="feat: Implementa o padrão Strategy para frete e pagamento">
+      <option name="closed" value="true" />
+      <created>1755034890134</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1755034890134</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Adiciona arquivos de configuração do IntelliJ e .gitignore" />
+    <MESSAGE value="feat: Adiciona o padrão Singleton com a classe StoreSettings" />
+    <MESSAGE value="feat: Implementa o padrão Strategy para frete e pagamento" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: Implementa o padrão Strategy para frete e pagamento" />
+  </component>
 </project>
